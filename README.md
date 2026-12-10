@@ -61,6 +61,10 @@ costs, or review how you built the strategy; a DSR above 0.95 does not make a pr
 one run with a report, that is what [overfit-kit](https://kushnirjoshua.gumroad.com/l/overfit-kit?utm_campaign=organic-promo&utm_medium=social&utm_source=lite-github) does.
 This repo is the free part and stays free.
 
+## Case study: a Sharpe that doubled and still failed
+Gross profitability (Novy-Marx, 2013), 11 published constructions counted as trials. Paper's sample years: Sharpe 0.35, deflated Sharpe 0.897, PBO 0.273. After publication: Sharpe 0.70, deflated Sharpe 0.881 (bar 0.95), PBO 0.623 (bar 0.5). A shorter record needs a higher hurdle, so a higher Sharpe can still fail. Chen-Zimmermann data, CC BY 4.0, our calculations, before costs.
+The paid [overfit-kit](https://kushnirjoshua.gumroad.com/l/overfit-kit?utm_campaign=organic-promo&utm_medium=social&utm_source=github&utm_content=readme-example) runs both checks plus the report; this repo stays the free part.
+
 ## Tests
 
 `python -m pytest -q`: known-answer checks against a plain-loop computation that shares no code with the tool, the
